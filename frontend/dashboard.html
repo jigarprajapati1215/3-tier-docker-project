@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3-Tier Application - Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="dashboard-section">
+            <div class="header">
+                <h1>Dashboard</h1>
+                <button id="logoutBtn" class="btn-secondary">Logout</button>
+            </div>
+            
+            <div class="content">
+                <div class="welcome-box">
+                    <h2>Welcome, <span id="userName"></span>!</h2>
+                    <p>Your email: <span id="userEmail"></span></p>
+                </div>
+                
+                <div class="users-section">
+                    <h2>All Registered Users</h2>
+                    <button id="refreshBtn" class="btn-primary">Refresh Users</button>
+                    
+                    <table id="usersTable" class="users-table">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Name</th>
+                                <th>Email</th>
+                                <th>Registered At</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Data will be populated here -->
+                        </tbody>
+                    </table>
+                    
+                    <div id="noUsers" class="no-users">
+                        <p>No users registered yet. Be the first one!</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="message" class="message"></div>
+        </div>
+    </div>
+    
+    <script src="dashboard.js"></script>
+</body>
+</html>
